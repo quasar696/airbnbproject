@@ -7,18 +7,92 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1475413A2BFCBAE900F51C9F /* DestinationSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 147541392BFCBAE900F51C9F /* DestinationSearchView.swift */; };
+		14BCE1BD2BFDA934008F4834 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1BC2BFDA934008F4834 /* ProfileView.swift */; };
+		14BCE1BF2BFDAC99008F4834 /* ProfileOptionRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1BE2BFDAC99008F4834 /* ProfileOptionRowView.swift */; };
+		14BCE1C12BFDB2C8008F4834 /* WishlistsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1C02BFDB2C8008F4834 /* WishlistsView.swift */; };
+		14BCE1C32BFDB57F008F4834 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1C22BFDB57F008F4834 /* MainTabView.swift */; };
+		14BCE1C72BFDBCD6008F4834 /* Listing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1C62BFDBCD6008F4834 /* Listing.swift */; };
+		14BCE1C92BFDC5AD008F4834 /* DeveloperPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1C82BFDC5AD008F4834 /* DeveloperPreview.swift */; };
+		14BCE1CE2BFDE57A008F4834 /* ExploreViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1CD2BFDE57A008F4834 /* ExploreViewModel.swift */; };
+		14BCE1D02BFDE629008F4834 /* ExploreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1CF2BFDE629008F4834 /* ExploreService.swift */; };
+		14BCE1D22BFE0BFC008F4834 /* Regions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1D12BFE0BFC008F4834 /* Regions.swift */; };
+		14BCE1D42BFF104D008F4834 /* ListingMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1D32BFF104D008F4834 /* ListingMapView.swift */; };
+		14BCE1D62BFF4023008F4834 /* ListingMapPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1D52BFF4023008F4834 /* ListingMapPreviewView.swift */; };
+		14BCE1DF2BFF59DB008F4834 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1DE2BFF59DB008F4834 /* LoginView.swift */; };
+		14BCE1E12BFF59F5008F4834 /* RegistrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1E02BFF59F5008F4834 /* RegistrationView.swift */; };
+		14BCE1E32BFF5A16008F4834 /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1E22BFF5A16008F4834 /* LoginViewModel.swift */; };
+		14BCE1E52BFF5A32008F4834 /* RegistrationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1E42BFF5A32008F4834 /* RegistrationViewModel.swift */; };
+		14BCE1E82BFF5F6B008F4834 /* PrimaryTextFieldModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1E72BFF5F6B008F4834 /* PrimaryTextFieldModifier.swift */; };
+		14BCE1EA2BFF602A008F4834 /* PrimaryButtonModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1E92BFF602A008F4834 /* PrimaryButtonModifier.swift */; };
+		14BCE1EC2BFF96FE008F4834 /* AuthenticationFormProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1EB2BFF96FE008F4834 /* AuthenticationFormProtocol.swift */; };
+		14BCE1EE2BFF9FFC008F4834 /* MockAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1ED2BFF9FFC008F4834 /* MockAuthService.swift */; };
+		14BCE1F02C00480F008F4834 /* AuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1EF2C00480F008F4834 /* AuthManager.swift */; };
+		14BCE1F32C008578008F4834 /* FirebaseAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE1F22C008578008F4834 /* FirebaseAuthService.swift */; };
+		14BCE20B2C0085EF008F4834 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 14BCE20A2C0085EF008F4834 /* FirebaseAuth */; };
+		14BCE2372C008A43008F4834 /* AuthServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE2362C008A43008F4834 /* AuthServiceProtocol.swift */; };
+		14BCE2392C009889008F4834 /* UserProfileHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE2382C009889008F4834 /* UserProfileHeaderView.swift */; };
+		14BCE23B2C0098A4008F4834 /* ProfileLoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE23A2C0098A4008F4834 /* ProfileLoginView.swift */; };
+		14BCE23D2C009C5A008F4834 /* CircularProfileImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE23C2C009C5A008F4834 /* CircularProfileImageView.swift */; };
+		14BCE2422C00AC49008F4834 /* WishlistEmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE2412C00AC49008F4834 /* WishlistEmptyStateView.swift */; };
+		14BCE2442C00AD70008F4834 /* WishlistLoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BCE2432C00AD70008F4834 /* WishlistLoginView.swift */; };
+		14BCE2622C01A7C4008F4834 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 14BCE2612C01A7C4008F4834 /* GoogleService-Info.plist */; };
+		14BCE2642C01A857008F4834 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 14BCE2632C01A857008F4834 /* FirebaseAnalytics */; };
+		14BCE2662C01A857008F4834 /* FirebaseAnalyticsOnDeviceConversion in Frameworks */ = {isa = PBXBuildFile; productRef = 14BCE2652C01A857008F4834 /* FirebaseAnalyticsOnDeviceConversion */; };
+		14BCE2682C01A857008F4834 /* FirebaseAnalyticsSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 14BCE2672C01A857008F4834 /* FirebaseAnalyticsSwift */; };
+		14BCE26A2C01A857008F4834 /* FirebaseAnalyticsWithoutAdIdSupport in Frameworks */ = {isa = PBXBuildFile; productRef = 14BCE2692C01A857008F4834 /* FirebaseAnalyticsWithoutAdIdSupport */; };
+		14BCE26C2C01A857008F4834 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = 14BCE26B2C01A857008F4834 /* FirebaseAppCheck */; };
 		14F8D1DF2BF9EA760003321A /* AirbnbProjectApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14F8D1DE2BF9EA760003321A /* AirbnbProjectApp.swift */; };
 		14F8D1E12BF9EA760003321A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14F8D1E02BF9EA760003321A /* ContentView.swift */; };
 		14F8D1E32BF9EA780003321A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 14F8D1E22BF9EA780003321A /* Assets.xcassets */; };
 		14F8D1E62BF9EA780003321A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 14F8D1E52BF9EA780003321A /* Preview Assets.xcassets */; };
+		14F8D1FB2BF9ED280003321A /* ExploreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14F8D1FA2BF9ED280003321A /* ExploreView.swift */; };
+		14F8D1FD2BF9EF040003321A /* ListingItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14F8D1FC2BF9EF040003321A /* ListingItemView.swift */; };
+		14F8D2002BF9FBD80003321A /* SearchAndFilterBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14F8D1FF2BF9FBD80003321A /* SearchAndFilterBar.swift */; };
+		14F8D2022BFA0A020003321A /* ListingDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14F8D2012BFA0A020003321A /* ListingDetailView.swift */; };
+		14F8D2052BFA0AF80003321A /* ListingImageCarouselView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14F8D2042BFA0AF80003321A /* ListingImageCarouselView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		147541392BFCBAE900F51C9F /* DestinationSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DestinationSearchView.swift; sourceTree = "<group>"; };
+		14BCE1BC2BFDA934008F4834 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		14BCE1BE2BFDAC99008F4834 /* ProfileOptionRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileOptionRowView.swift; sourceTree = "<group>"; };
+		14BCE1C02BFDB2C8008F4834 /* WishlistsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishlistsView.swift; sourceTree = "<group>"; };
+		14BCE1C22BFDB57F008F4834 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		14BCE1C62BFDBCD6008F4834 /* Listing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Listing.swift; sourceTree = "<group>"; };
+		14BCE1C82BFDC5AD008F4834 /* DeveloperPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeveloperPreview.swift; sourceTree = "<group>"; };
+		14BCE1CD2BFDE57A008F4834 /* ExploreViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreViewModel.swift; sourceTree = "<group>"; };
+		14BCE1CF2BFDE629008F4834 /* ExploreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreService.swift; sourceTree = "<group>"; };
+		14BCE1D12BFE0BFC008F4834 /* Regions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regions.swift; sourceTree = "<group>"; };
+		14BCE1D32BFF104D008F4834 /* ListingMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListingMapView.swift; sourceTree = "<group>"; };
+		14BCE1D52BFF4023008F4834 /* ListingMapPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListingMapPreviewView.swift; sourceTree = "<group>"; };
+		14BCE1DE2BFF59DB008F4834 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		14BCE1E02BFF59F5008F4834 /* RegistrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegistrationView.swift; sourceTree = "<group>"; };
+		14BCE1E22BFF5A16008F4834 /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
+		14BCE1E42BFF5A32008F4834 /* RegistrationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegistrationViewModel.swift; sourceTree = "<group>"; };
+		14BCE1E72BFF5F6B008F4834 /* PrimaryTextFieldModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryTextFieldModifier.swift; sourceTree = "<group>"; };
+		14BCE1E92BFF602A008F4834 /* PrimaryButtonModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButtonModifier.swift; sourceTree = "<group>"; };
+		14BCE1EB2BFF96FE008F4834 /* AuthenticationFormProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationFormProtocol.swift; sourceTree = "<group>"; };
+		14BCE1ED2BFF9FFC008F4834 /* MockAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAuthService.swift; sourceTree = "<group>"; };
+		14BCE1EF2C00480F008F4834 /* AuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthManager.swift; sourceTree = "<group>"; };
+		14BCE1F22C008578008F4834 /* FirebaseAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseAuthService.swift; sourceTree = "<group>"; };
+		14BCE2362C008A43008F4834 /* AuthServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthServiceProtocol.swift; sourceTree = "<group>"; };
+		14BCE2382C009889008F4834 /* UserProfileHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfileHeaderView.swift; sourceTree = "<group>"; };
+		14BCE23A2C0098A4008F4834 /* ProfileLoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileLoginView.swift; sourceTree = "<group>"; };
+		14BCE23C2C009C5A008F4834 /* CircularProfileImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularProfileImageView.swift; sourceTree = "<group>"; };
+		14BCE2412C00AC49008F4834 /* WishlistEmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishlistEmptyStateView.swift; sourceTree = "<group>"; };
+		14BCE2432C00AD70008F4834 /* WishlistLoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishlistLoginView.swift; sourceTree = "<group>"; };
+		14BCE2612C01A7C4008F4834 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		14F8D1DB2BF9EA760003321A /* AirbnbProject.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AirbnbProject.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		14F8D1DE2BF9EA760003321A /* AirbnbProjectApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AirbnbProjectApp.swift; sourceTree = "<group>"; };
 		14F8D1E02BF9EA760003321A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		14F8D1E22BF9EA780003321A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		14F8D1E52BF9EA780003321A /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		14F8D1FA2BF9ED280003321A /* ExploreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreView.swift; sourceTree = "<group>"; };
+		14F8D1FC2BF9EF040003321A /* ListingItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListingItemView.swift; sourceTree = "<group>"; };
+		14F8D1FF2BF9FBD80003321A /* SearchAndFilterBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchAndFilterBar.swift; sourceTree = "<group>"; };
+		14F8D2012BFA0A020003321A /* ListingDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListingDetailView.swift; sourceTree = "<group>"; };
+		14F8D2042BFA0AF80003321A /* ListingImageCarouselView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListingImageCarouselView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -26,12 +100,165 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				14BCE2682C01A857008F4834 /* FirebaseAnalyticsSwift in Frameworks */,
+				14BCE26A2C01A857008F4834 /* FirebaseAnalyticsWithoutAdIdSupport in Frameworks */,
+				14BCE2642C01A857008F4834 /* FirebaseAnalytics in Frameworks */,
+				14BCE2662C01A857008F4834 /* FirebaseAnalyticsOnDeviceConversion in Frameworks */,
+				14BCE26C2C01A857008F4834 /* FirebaseAppCheck in Frameworks */,
+				14BCE20B2C0085EF008F4834 /* FirebaseAuth in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		14BCE1C42BFDBC80008F4834 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1C62BFDBCD6008F4834 /* Listing.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		14BCE1C52BFDBC8E008F4834 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				14F8D1FC2BF9EF040003321A /* ListingItemView.swift */,
+				14F8D2012BFA0A020003321A /* ListingDetailView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		14BCE1CA2BFDE51E008F4834 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1CD2BFDE57A008F4834 /* ExploreViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		14BCE1CB2BFDE521008F4834 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				14F8D1FA2BF9ED280003321A /* ExploreView.swift */,
+				14F8D1FF2BF9FBD80003321A /* SearchAndFilterBar.swift */,
+				147541392BFCBAE900F51C9F /* DestinationSearchView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		14BCE1CC2BFDE523008F4834 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1CF2BFDE629008F4834 /* ExploreService.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		14BCE1D72BFF5913008F4834 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1DD2BFF5949008F4834 /* Manager */,
+				14BCE1DC2BFF5947008F4834 /* Model */,
+				14BCE1DB2BFF5945008F4834 /* Protocols */,
+				14BCE1D82BFF593E008F4834 /* Service */,
+				14BCE1DA2BFF5943008F4834 /* Views */,
+				14BCE1D92BFF5941008F4834 /* ViewModels */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		14BCE1D82BFF593E008F4834 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1ED2BFF9FFC008F4834 /* MockAuthService.swift */,
+				14BCE1F22C008578008F4834 /* FirebaseAuthService.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		14BCE1D92BFF5941008F4834 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1E22BFF5A16008F4834 /* LoginViewModel.swift */,
+				14BCE1E42BFF5A32008F4834 /* RegistrationViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		14BCE1DA2BFF5943008F4834 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1DE2BFF59DB008F4834 /* LoginView.swift */,
+				14BCE1E02BFF59F5008F4834 /* RegistrationView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		14BCE1DB2BFF5945008F4834 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1EB2BFF96FE008F4834 /* AuthenticationFormProtocol.swift */,
+				14BCE2362C008A43008F4834 /* AuthServiceProtocol.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		14BCE1DC2BFF5947008F4834 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		14BCE1DD2BFF5949008F4834 /* Manager */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1EF2C00480F008F4834 /* AuthManager.swift */,
+			);
+			path = Manager;
+			sourceTree = "<group>";
+		};
+		14BCE1E62BFF5F35008F4834 /* Modifiers */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1E72BFF5F6B008F4834 /* PrimaryTextFieldModifier.swift */,
+				14BCE1E92BFF602A008F4834 /* PrimaryButtonModifier.swift */,
+			);
+			path = Modifiers;
+			sourceTree = "<group>";
+		};
+		14BCE23E2C00ABFC008F4834 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1C02BFDB2C8008F4834 /* WishlistsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		14BCE23F2C00AC09008F4834 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		14BCE2402C00AC17008F4834 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		14BCE2452C00AEA8008F4834 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE2412C00AC49008F4834 /* WishlistEmptyStateView.swift */,
+				14BCE2432C00AD70008F4834 /* WishlistLoginView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
 		14F8D1D22BF9EA760003321A = {
 			isa = PBXGroup;
 			children = (
@@ -51,9 +278,13 @@
 		14F8D1DD2BF9EA760003321A /* AirbnbProject */ = {
 			isa = PBXGroup;
 			children = (
-				14F8D1DE2BF9EA760003321A /* AirbnbProjectApp.swift */,
-				14F8D1E02BF9EA760003321A /* ContentView.swift */,
+				14F8D1F12BF9EACC0003321A /* App */,
+				14F8D1F02BF9EACA0003321A /* Core */,
+				14F8D1EF2BF9EAC60003321A /* Extensions */,
+				14F8D1EC2BF9EAAC0003321A /* Models */,
+				14F8D1F22BF9EB3D0003321A /* Utils */,
 				14F8D1E22BF9EA780003321A /* Assets.xcassets */,
+				14BCE2612C01A7C4008F4834 /* GoogleService-Info.plist */,
 				14F8D1E42BF9EA780003321A /* Preview Content */,
 			);
 			path = AirbnbProject;
@@ -65,6 +296,129 @@
 				14F8D1E52BF9EA780003321A /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		14F8D1EC2BF9EAAC0003321A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		14F8D1EF2BF9EAC60003321A /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1C82BFDC5AD008F4834 /* DeveloperPreview.swift */,
+				14BCE1D12BFE0BFC008F4834 /* Regions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		14F8D1F02BF9EACA0003321A /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1D72BFF5913008F4834 /* Authentication */,
+				14F8D2032BFA0AB00003321A /* Components */,
+				14F8D1F32BF9EBAD0003321A /* Explore */,
+				14F8D1F42BF9EBB80003321A /* Listings */,
+				14F8D1F52BF9EBCF0003321A /* MapView */,
+				14F8D1F62BF9EBE00003321A /* Profile */,
+				14F8D1F72BF9EBF20003321A /* Root */,
+				14F8D1F82BF9EC060003321A /* TabBar */,
+				14F8D1F92BF9EC180003321A /* Wishlists */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		14F8D1F12BF9EACC0003321A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				14F8D1DE2BF9EA760003321A /* AirbnbProjectApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		14F8D1F22BF9EB3D0003321A /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1E62BFF5F35008F4834 /* Modifiers */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		14F8D1F32BF9EBAD0003321A /* Explore */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1CC2BFDE523008F4834 /* Service */,
+				14BCE1CB2BFDE521008F4834 /* View */,
+				14BCE1CA2BFDE51E008F4834 /* ViewModel */,
+			);
+			path = Explore;
+			sourceTree = "<group>";
+		};
+		14F8D1F42BF9EBB80003321A /* Listings */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1C42BFDBC80008F4834 /* Model */,
+				14BCE1C52BFDBC8E008F4834 /* View */,
+			);
+			path = Listings;
+			sourceTree = "<group>";
+		};
+		14F8D1F52BF9EBCF0003321A /* MapView */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1D32BFF104D008F4834 /* ListingMapView.swift */,
+				14BCE1D52BFF4023008F4834 /* ListingMapPreviewView.swift */,
+			);
+			path = MapView;
+			sourceTree = "<group>";
+		};
+		14F8D1F62BF9EBE00003321A /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1BC2BFDA934008F4834 /* ProfileView.swift */,
+				14BCE1BE2BFDAC99008F4834 /* ProfileOptionRowView.swift */,
+				14BCE2382C009889008F4834 /* UserProfileHeaderView.swift */,
+				14BCE23A2C0098A4008F4834 /* ProfileLoginView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		14F8D1F72BF9EBF20003321A /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				14F8D1E02BF9EA760003321A /* ContentView.swift */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+		14F8D1F82BF9EC060003321A /* TabBar */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE1C22BFDB57F008F4834 /* MainTabView.swift */,
+			);
+			path = TabBar;
+			sourceTree = "<group>";
+		};
+		14F8D1F92BF9EC180003321A /* Wishlists */ = {
+			isa = PBXGroup;
+			children = (
+				14BCE2452C00AEA8008F4834 /* Components */,
+				14BCE2402C00AC17008F4834 /* Model */,
+				14BCE23F2C00AC09008F4834 /* ViewModel */,
+				14BCE23E2C00ABFC008F4834 /* Views */,
+			);
+			path = Wishlists;
+			sourceTree = "<group>";
+		};
+		14F8D2032BFA0AB00003321A /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				14F8D2042BFA0AF80003321A /* ListingImageCarouselView.swift */,
+				14BCE23C2C009C5A008F4834 /* CircularProfileImageView.swift */,
+			);
+			path = Components;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -83,6 +437,14 @@
 			dependencies = (
 			);
 			name = AirbnbProject;
+			packageProductDependencies = (
+				14BCE20A2C0085EF008F4834 /* FirebaseAuth */,
+				14BCE2632C01A857008F4834 /* FirebaseAnalytics */,
+				14BCE2652C01A857008F4834 /* FirebaseAnalyticsOnDeviceConversion */,
+				14BCE2672C01A857008F4834 /* FirebaseAnalyticsSwift */,
+				14BCE2692C01A857008F4834 /* FirebaseAnalyticsWithoutAdIdSupport */,
+				14BCE26B2C01A857008F4834 /* FirebaseAppCheck */,
+			);
 			productName = AirbnbProject;
 			productReference = 14F8D1DB2BF9EA760003321A /* AirbnbProject.app */;
 			productType = "com.apple.product-type.application";
@@ -111,6 +473,9 @@
 				Base,
 			);
 			mainGroup = 14F8D1D22BF9EA760003321A;
+			packageReferences = (
+				14BCE1F12C006685008F4834 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			productRefGroup = 14F8D1DC2BF9EA760003321A /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -127,6 +492,7 @@
 			files = (
 				14F8D1E62BF9EA780003321A /* Preview Assets.xcassets in Resources */,
 				14F8D1E32BF9EA780003321A /* Assets.xcassets in Resources */,
+				14BCE2622C01A7C4008F4834 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -137,8 +503,41 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				14F8D2052BFA0AF80003321A /* ListingImageCarouselView.swift in Sources */,
+				14BCE1F02C00480F008F4834 /* AuthManager.swift in Sources */,
+				14BCE1BD2BFDA934008F4834 /* ProfileView.swift in Sources */,
+				14BCE1E32BFF5A16008F4834 /* LoginViewModel.swift in Sources */,
+				14BCE1BF2BFDAC99008F4834 /* ProfileOptionRowView.swift in Sources */,
+				14BCE2422C00AC49008F4834 /* WishlistEmptyStateView.swift in Sources */,
+				14BCE1E12BFF59F5008F4834 /* RegistrationView.swift in Sources */,
+				1475413A2BFCBAE900F51C9F /* DestinationSearchView.swift in Sources */,
 				14F8D1E12BF9EA760003321A /* ContentView.swift in Sources */,
+				14F8D1FD2BF9EF040003321A /* ListingItemView.swift in Sources */,
+				14BCE1CE2BFDE57A008F4834 /* ExploreViewModel.swift in Sources */,
+				14BCE1D22BFE0BFC008F4834 /* Regions.swift in Sources */,
+				14BCE1C12BFDB2C8008F4834 /* WishlistsView.swift in Sources */,
+				14BCE1C72BFDBCD6008F4834 /* Listing.swift in Sources */,
+				14BCE23D2C009C5A008F4834 /* CircularProfileImageView.swift in Sources */,
+				14BCE2372C008A43008F4834 /* AuthServiceProtocol.swift in Sources */,
+				14F8D1FB2BF9ED280003321A /* ExploreView.swift in Sources */,
+				14BCE1E52BFF5A32008F4834 /* RegistrationViewModel.swift in Sources */,
+				14F8D2002BF9FBD80003321A /* SearchAndFilterBar.swift in Sources */,
+				14BCE1EA2BFF602A008F4834 /* PrimaryButtonModifier.swift in Sources */,
+				14BCE1D62BFF4023008F4834 /* ListingMapPreviewView.swift in Sources */,
+				14BCE2442C00AD70008F4834 /* WishlistLoginView.swift in Sources */,
+				14F8D2022BFA0A020003321A /* ListingDetailView.swift in Sources */,
+				14BCE1EC2BFF96FE008F4834 /* AuthenticationFormProtocol.swift in Sources */,
 				14F8D1DF2BF9EA760003321A /* AirbnbProjectApp.swift in Sources */,
+				14BCE23B2C0098A4008F4834 /* ProfileLoginView.swift in Sources */,
+				14BCE1C32BFDB57F008F4834 /* MainTabView.swift in Sources */,
+				14BCE1C92BFDC5AD008F4834 /* DeveloperPreview.swift in Sources */,
+				14BCE1D42BFF104D008F4834 /* ListingMapView.swift in Sources */,
+				14BCE1F32C008578008F4834 /* FirebaseAuthService.swift in Sources */,
+				14BCE1EE2BFF9FFC008F4834 /* MockAuthService.swift in Sources */,
+				14BCE1E82BFF5F6B008F4834 /* PrimaryTextFieldModifier.swift in Sources */,
+				14BCE1DF2BFF59DB008F4834 /* LoginView.swift in Sources */,
+				14BCE1D02BFDE629008F4834 /* ExploreService.swift in Sources */,
+				14BCE2392C009889008F4834 /* UserProfileHeaderView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -344,6 +743,50 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		14BCE1F12C006685008F4834 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.26.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		14BCE20A2C0085EF008F4834 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 14BCE1F12C006685008F4834 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		14BCE2632C01A857008F4834 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 14BCE1F12C006685008F4834 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		14BCE2652C01A857008F4834 /* FirebaseAnalyticsOnDeviceConversion */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 14BCE1F12C006685008F4834 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsOnDeviceConversion;
+		};
+		14BCE2672C01A857008F4834 /* FirebaseAnalyticsSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 14BCE1F12C006685008F4834 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsSwift;
+		};
+		14BCE2692C01A857008F4834 /* FirebaseAnalyticsWithoutAdIdSupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 14BCE1F12C006685008F4834 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsWithoutAdIdSupport;
+		};
+		14BCE26B2C01A857008F4834 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 14BCE1F12C006685008F4834 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 14F8D1D32BF9EA760003321A /* Project object */;
 }
