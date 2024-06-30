@@ -15,17 +15,17 @@ struct ExploreView: View {
     var body: some View {
         NavigationStack{
             
-            if showDestinationSearchView {
-                DestinationSearchView(show: $showDestinationSearchView, viewModel: viewModel)
-            } else {
+//            if showDestinationSearchView {
+//                DestinationSearchView(show: $showDestinationSearchView, viewModel: viewModel)
+//            } else {
                 ZStack (alignment: .bottom) {
                     ScrollView{
-                        SearchAndFilterBar(location: $viewModel.searchLocation)
-                            .onTapGesture {
-                                withAnimation(.snappy) {
-                                    showDestinationSearchView.toggle()
-                                }
-                            }
+//                        SearchAndFilterBar(location: $viewModel.searchLocation)
+//                            .onTapGesture {
+//                                withAnimation(.snappy) {
+//                                    showDestinationSearchView.toggle()
+//                                }
+//                            }
                         
                         LazyVStack (spacing: 32) {
                             ForEach(viewModel.listings) { listing in
@@ -61,7 +61,7 @@ struct ExploreView: View {
                 .sheet(isPresented: $showMapView, content: {
                     ListingMapView(listings: viewModel.listings)
                 })
-            }
+//            }
         }
     }
 }
